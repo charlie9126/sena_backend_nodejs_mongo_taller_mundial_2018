@@ -1,0 +1,47 @@
+team,playerNumber,position,playerName,birthDate,shirtName,club,height,weight
+Colombia,1,GK,OSPINA David,1988-08-31,OSPINA,Arsenal FC (ENG),183,80
+Colombia,2,CB,ZAPATA Cristian,1986-09-30,C. ZAPATA,AC Milan (ITA),187,82
+Colombia,3,CB,MURILLO Oscar,1988-04-18,O. MURILLO,CF Pachuca (MEX),184,80
+Colombia,4,CB,ARIAS Santiago,1992-01-13,ARIAS,PSV Eindhoven (NED),177,71
+Colombia,5,CM,BARRIOS Wilmar,1993-10-16,BARRIOS,CA Boca Juniors (ARG),178,74
+Colombia,6,CM,SANCHEZ Carlos,1986-02-06,C. SANCHEZ,RCD Espanyol (ESP),182,82
+Colombia,7,CF,BACCA Carlos,1986-09-08,BACCA,Villarreal CF (ESP),181,77
+Colombia,8,CM,AGUILAR Abel,1985-01-06,AGUILAR T.,AC Deportivo Cali (COL),185,82
+Colombia,9,CF,FALCAO Radamel,1986-02-10,FALCAO,AS Monaco (FRA),177,72
+Colombia,10,CM,RODRIGUEZ James,1991-07-12,JAMES,FC Bayern München (GER),180,75
+Colombia,11,CM,CUADRADO Juan,1988-05-26,CUADRADO,Juventus FC (ITA),179,72
+Colombia,12,GK,VARGAS Camilo,1989-03-09,C. VARGAS,AC Deportivo Cali (COL),185,80
+Colombia,13,CB,MINA Yerry,1994-09-23,Y. MINA,FC Barcelona (ESP),194,95
+Colombia,14,CF,MURIEL Luis,1991-04-16,L. MURIEL,Sevilla FC (ESP),178,79
+Colombia,15,CM,URIBE Mateus,1991-03-21,M. URIBE,Club América (MEX),182,71
+Colombia,16,CM,LERMA Jefferson,1994-10-25,J. LERMA,Levante UD (ESP),179,70
+Colombia,17,CB,MOJICA Johan,1992-08-21,J. MOJICA,Girona FC (ESP),185,66
+Colombia,18,CB,FABRA Frank,1991-02-22,FABRA,CA Boca Juniors (ARG),172,72
+Colombia,19,CF,BORJA Miguel,1993-01-26,M. BORJA,SE Palmeiras (BRA),183,74
+Colombia,20,CM,QUINTERO Juan,1993-01-18,J. QUINTERO,CA River Plate (ARG),169,64
+Colombia,21,CF,IZQUIERDO Jose,1992-07-07,IZQUIERDO,Brighton & Hove Albion FC (ENG),171,73
+Colombia,22,GK,CUADRADO Jose,1985-06-01,J.F. CUADRADO,CD Once Caldas (COL),180,80
+Colombia,23,CB,SANCHEZ Davinson,1996-06-12,D. SANCHEZ,Tottenham Hotspur FC (ENG),187,81
+Japan,1,GK,KAWASHIMA Eiji,1983-03-20,KAWASHIMA,FC Metz (FRA),185,74
+Japan,2,CB,UEDA Naomichi,1994-10-24,UEDA,Kashima Antlers (JPN),186,79
+Japan,3,CB,SHOJI Gen,1992-12-11,SHOJI,Kashima Antlers (JPN),182,74
+Japan,4,CM,HONDA Keisuke,1986-06-13,HONDA,CF Pachuca (MEX),182,74
+Japan,5,CB,NAGATOMO Yuto,1986-09-12,NAGATOMO,Galatasaray SK (TUR),170,68
+Japan,6,CB,ENDO Wataru,1993-02-09,ENDO,Urawa Reds (JPN),178,75
+Japan,7,CM,SHIBASAKI Gaku,1992-05-28,SHIBASAKI,Getafe CF (ESP),175,64
+Japan,8,CM,HARAGUCHI Genki,1991-05-09,HARAGUCHI,Fortuna Düsseldorf (GER),178,68
+Japan,9,CF,OKAZAKI Shinji,1986-04-16,OKAZAKI,Leicester City FC (ENG),174,70
+Japan,10,CM,KAGAWA Shinji,1989-03-17,KAGAWA,Borussia Dortmund (GER),175,68
+Japan,11,CM,USAMI Takashi,1992-05-06,USAMI,Fortuna Düsseldorf (GER),178,72
+Japan,12,GK,HIGASHIGUCHI Masaaki,1986-05-12,HIGASHIGUCHI,Gamba Osaka (JPN),184,78
+Japan,13,CF,MUTO Yoshinori,1992-07-15,MUTO,FSV Mainz 05 (GER),179,72
+Japan,14,CM,INUI Takashi,1988-06-02,INUI,SD Eibar (ESP),169,59
+Japan,15,CF,OSAKO Yuya,1990-05-18,OSAKO,1. FC Köln (GER),182,71
+Japan,16,CM,YAMAGUCHI Hotaru,1990-10-06,YAMAGUCHI,Cerezo Osaka (JPN),173,72
+Japan,17,CM,HASEBE Makoto,1984-01-18,HASEBE,Eintracht Frankfurt (GER),180,72
+Japan,18,CM,OSHIMA Ryota,1993-01-23,OHSHIMA,Kawasaki Frontale (JPN),168,64
+Japan,19,CB,SAKAI Hiroki,1990-04-12,H. SAKAI,Olympique Marseille (FRA),183,70
+Japan,20,CB,MAKINO Tomoaki,1987-05-11,MAKINO,Urawa Reds (JPN),182,77
+Japan,21,CB,SAKAI Gotoku,1991-03-14,G. SAKAI,Hamburger SV (GER),176,74
+Japan,22,CB,YOSHIDA Maya,1988-08-24,YOSHIDA,Southampton FC (ENG),189,78
+Japan,23,GK,NAKAMURA Kosuke,1995-02-27,NAKAMURA,Kashiwa Reysol (JPN),184,72
