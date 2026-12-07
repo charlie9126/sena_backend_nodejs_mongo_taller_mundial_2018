@@ -1,26 +1,17 @@
 use("mundial2018");
 
-// TAREA 3: Actualizar a James Rodríguez
-// Antes:   shirtName "JAMES",      club "FC Bayern München (GER)"
-// Después: shirtName "RODRÍGUEZ",  club "Real Madrid CF (ESP)"
-db.players.updateOne(
-  { shirtName: "JAMES" },
-  { $set: { shirtName: "RODRÍGUEZ", club: "Real Madrid CF (ESP)" } },
-);
-
-db.matches.find(); // todos
-db.matches.countDocuments(); // cuántos hay
-db.matches.findOne();
-
-db.matches.insertOne({
-  team1: "Colombia",
-  team2: "England",
-  date: new Date("2018-08-20T06:00:00.000Z"),
-});
-
+// Consultas de verificación
 db.matches.find();
+db.matches.countDocuments();
+db.players.findOne({ team: "Colombia", playerNumber: 10 });
 
-db.matches.updateOne(
-  { _id: ObjectId("6b173a16eca0a6a772a5cbd5") },
-  { $set: { date: new Date("2018-08-20T18:00:00.000Z") } },
-);
+// Corrección: fecha del partido England quedó en 1970 (hora inválida "T6:00")
+// db.matches.updateOne(
+//   { _id: ObjectId("6b173a16eca0a6a772a5cbd5") },
+//   { $set: { date: new Date("2018-08-20T18:00:00.000Z") } }
+// );
+
+// Limpieza: partidos England duplicados por ejecutar el archivo completo
+// db.matches.deleteMany({
+//   _id: { $in: [ObjectId("6b173b2107cadac46b968431"), ObjectId("6b173a51448813b9d1c5dda0")] }
+// });
